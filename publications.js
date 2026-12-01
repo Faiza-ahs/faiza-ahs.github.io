@@ -19,12 +19,11 @@
 
 const PUBLICATIONS = [
 
-  // TODO: replace with the real working title and author list before going live.
   {
     year: 2027,
     status: "in preparation",
-    authors: "F. Ahsan, G. Li Manni, et al.",
-    title: "Multireference study of C–H activation by an iron(IV)-oxo complex (working title)",
+    authors: "F. Ahsan, L. Bonfirraro, G. Li Manni, M. Swart",
+    title: "A comparative study of the performance of DFT and multiconfigurational methods for barrier heights in high-valent iron-oxo complexes",
     journal: "",
     note: "",
     doi: "",
