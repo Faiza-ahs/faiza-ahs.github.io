@@ -9,6 +9,12 @@
   <meta property="og:title" content="Faiza Ahsan — Computational chemist">
   <meta property="og:description" content="Electronic structure and reactivity of iron-oxo complexes, studied with DFT and multireference methods.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://faiza-ahs.github.io/">
+  <meta property="og:image" content="https://faiza-ahs.github.io/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta property="og:image:alt" content="Cover of the doctoral thesis by Faiza Ahsan, University of Girona, 2026">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -39,9 +45,7 @@
       <h1 id="name">Dr. Faiza Ahsan</h1>
       <p class="subtitle">Computational chemist · Iron-oxo chemistry and oxidation catalysis</p>
 
-      <!-- To add a photo later, uncomment and put the image in the same folder:
-      <img class="portrait" src="faiza.jpg" alt="Portrait of Faiza Ahsan" width="160" height="200">
-      -->
+      <img class="portrait" src="images/portrait.jpg" alt="Portrait of Faiza Ahsan" width="160" height="200">
 
       <p>I am a computational chemist working on how high-valent iron-oxo complexes oxidise C–H and C=C bonds. I combine density functional theory with multireference wavefunction methods (CASSCF, CASPT2 and MC-PDFT) to describe the electronic structure of these reactive intermediates and the reaction pathways they follow.</p>
       <p>I received my PhD in Chemistry, <i>cum laude</i>, from the Institute of Computational Chemistry and Catalysis (IQCC) at the University of Girona in 2026, supervised by Prof. Marcel Swart.</p>
@@ -69,30 +73,51 @@
         <li><span class="when">Jun 2025</span><span class="what">Member of the team awarded the Royal Society of Chemistry’s <a href="https://www.rsc.org/standards-and-recognition/prizes/winners/nonheme-iron-oxo-oxidants">Dalton Horizon Prize</a> for work on nonheme iron-oxo oxidants.</span></li>
         <li><span class="when">2025</span><span class="what">Our work on the syn and anti isomers of [Fe<sup>IV</sup>(O)(TMC)]<sup>2+</sup> was selected as a <a href="https://res2.bsc.es/es/RESultados/actividades-destacadas/reactivity-of-the-first-characterized-high-valent-metal-oxo-species">RES Success Story</a> by the Spanish Supercomputing Network.</span></li>
       </ul>
+      <div class="photos">
+        <figure style="flex: 1.33">
+          <img src="images/news-phd-defence.jpg" alt="Faiza Ahsan presenting her PhD defence at a University of Girona lectern" width="900" height="675" loading="lazy">
+          <figcaption>PhD defence, Girona, 2026</figcaption>
+        </figure>
+        <figure style="flex: 0.81">
+          <img src="images/news-dalton-prize.jpg" alt="Faiza Ahsan holding the Royal Society of Chemistry 2025 Horizon Prize trophy" width="700" height="868" loading="lazy">
+          <figcaption>Dalton Horizon Prize, 2025</figcaption>
+        </figure>
+        <figure style="flex: 1.68">
+          <img src="images/news-lindau.jpg" alt="Faiza Ahsan in front of the 75th Lindau Nobel Laureate Meeting display" width="900" height="536" loading="lazy">
+          <figcaption>Lindau Nobel Laureate Meeting, 2026</figcaption>
+        </figure>
+      </div>
     </section>
 
     <!-- ============ RESEARCH ============ -->
     <section aria-labelledby="research">
       <h2 id="research">Research</h2>
-      <p>High-valent iron-oxo species are the reactive intermediates of many oxidising enzymes and of the synthetic catalysts modelled on them. Their reactivity depends on closely spaced spin states and on which orbitals accept electrons during the reaction, so they need a careful choice of theory. My work sits between electronic-structure method and chemical mechanism.</p>
+      <p>My research focuses on high-valent iron-oxo complexes, the reactive intermediates of many oxidising enzymes and of the synthetic catalysts designed to mimic them. These species have several spin states close in energy, and their reactivity depends on which spin state and which iron d orbital take part in the reaction. I use computational methods to understand how they activate C–H and C=C bonds, and to test how reliable these methods are for such systems.</p>
 
       <h3>Reaction channels in hydrogen atom transfer</h3>
-      <p>An Fe(IV)=O unit can abstract a hydrogen atom along a σ or a π channel, depending on how the substrate approaches and which iron d orbital receives the electron. I characterise these channels and the factors that select between them, using DFT reaction profiles together with orbital and spin-density analysis.</p>
-      <!-- Optional figure. Save the image in a folder called "figures" and uncomment:
+      <p>In hydrogen atom transfer, the substrate can approach the Fe(IV)=O unit in two ways. In the σ channel it comes in along the Fe–O axis and the electron goes into the Fe d<sub>z²</sub> orbital; in the π channel it approaches from the side and the electron goes into Fe d<sub>xz</sub>/d<sub>yz</sub>. Using DFT reaction profiles together with orbital and spin-density analysis, I study which channel a complex follows and what controls this choice.</p>
       <figure>
-        <img src="figures/hat-channels.png" alt="Describe what the figure shows, in one sentence." width="680" height="400">
-        <figcaption>Short caption. Source: F. Ahsan et al., J. Inorg. Biochem. 2025.</figcaption>
+        <img src="images/fig-hat-channels.svg" alt="Schematic of the σ channel, where the C–H bond approaches Fe=O head-on, and the π channel, where it approaches at about 120 degrees" width="680" height="340" loading="lazy">
+        <figcaption>The two channels for hydrogen atom transfer by Fe(IV)=O. Schematic.</figcaption>
       </figure>
-      -->
 
       <h3>Multireference description of iron-oxo species</h3>
-      <p>DFT results for iron-oxo complexes can depend strongly on the chosen functional, especially for spin-state energetics. Together with Giovanni Li Manni, whom I first worked with during a research stay at the Max Planck Institute for Solid State Research in Stuttgart, I study model Fe(IV)=O complexes and their C–H activation with CASSCF, CASPT2 and MC-PDFT, and compare the results with DFT.</p>
+      <p>For iron-oxo complexes, DFT results such as spin-state energies and reaction barriers can change considerably with the choice of functional. Together with Giovanni Li Manni, with whom I worked during my research stay at the Max Planck Institute for Solid State Research in Stuttgart, I calculate barrier heights for C–H activation by model Fe(IV)=O complexes with CASSCF, CASPT2 and MC-PDFT, and compare them with a range of density functionals.</p>
+      <figure>
+        <img src="images/fig-feo-orbitals.svg" alt="Energy-level diagram of the Fe(IV)=O d orbitals with electron occupations for the S = 1 and S = 2 states" width="680" height="340" loading="lazy">
+        <figcaption>The iron d orbitals of Fe(IV)=O in its two lowest spin states. Schematic.</figcaption>
+      </figure>
 
       <h3>Ligand effects on iron-oxo reactivity</h3>
-      <p>Much of my work is the computational part of collaborations with experimental groups. One example is the first crystallographically characterised iron(IV)-oxo complex, [Fe<sup>IV</sup>(O)(TMC)]<sup>2+</sup>, studied with the group of Lawrence Que Jr. Its syn isomer transfers an oxygen atom about 1000 times faster than the anti isomer, while their hydrogen atom transfer rates differ only by a factor of 2–3. Our calculations traced the large difference to the loss of the axial acetonitrile ligand, which happens only in the syn isomer and lowers an iron acceptor orbital by about 0.5 eV. This work was featured as a <a href="https://res2.bsc.es/es/RESultados/actividades-destacadas/reactivity-of-the-first-characterized-high-valent-metal-oxo-species">RES Success Story</a> (Spanish Supercomputing Network). Another example is a Ru(III)-hypochlorite species related to haloperoxidase enzymes. This collaboration on nonheme iron-oxo oxidants received the 2025 Dalton Horizon Prize.</p>
+      <p>Much of my work is the computational part of collaborations with experimental groups. With the group of Lawrence Que Jr. at the University of Minnesota, we studied [Fe<sup>IV</sup>(O)(TMC)]<sup>2+</sup>, the first iron(IV)-oxo complex to be characterised by X-ray crystallography. Its syn isomer transfers an oxygen atom about 850 times faster than the anti isomer, while for hydrogen atom transfer the difference is only a factor of 1.5–3. Our calculations showed that the large difference comes from the loss of the axial acetonitrile ligand, which happens only in the syn isomer and lowers an iron acceptor orbital by about 0.5 eV. This project was featured as a <a href="https://res2.bsc.es/es/RESultados/actividades-destacadas/reactivity-of-the-first-characterized-high-valent-metal-oxo-species">RES Success Story</a> by the Spanish Supercomputing Network, and the collaboration on nonheme iron-oxo oxidants received the 2025 Dalton Horizon Prize of the Royal Society of Chemistry.</p>
+      <figure>
+        <img src="images/fig-tmc-syn-anti.svg" alt="Side views of the anti and syn isomers of the Fe(IV)-oxo TMC complex, showing acetonitrile bound in anti and dissociating in syn" width="680" height="400" loading="lazy">
+        <figcaption>Anti and syn isomers of [Fe<sup>IV</sup>(O)(TMC)]<sup>2+</sup>. Schematic; see the <a href="https://doi.org/10.1073/pnas.2319799121">PNAS paper</a> for the computed structures.</figcaption>
+      </figure>
+      <p>With the Draksharapu group, I also studied a Ru(III)-hypochlorite species with similarities to heme-dependent haloperoxidase enzymes.</p>
 
       <h3>Earlier work: nonlinear optical materials</h3>
-      <p>During my MS at COMSATS University Islamabad, supervised by Prof. Khurshid Ayub, I used DFT to design molecules with large nonlinear optical responses, including transition metalides, superalkali-doped systems and polaronic oligomers. I also studied adsorption on C<sub>2</sub>N surfaces and noble-gas storage in polycationic clusters.</p>
+      <p>During my MS at COMSATS University Islamabad, in the group of Prof. Khurshid Ayub, I used DFT to design molecules with large nonlinear optical responses, such as transition metalides, superalkali-doped systems and polaronic oligomers. I also studied the adsorption of drug molecules and chemical warfare agents on C<sub>2</sub>N surfaces, and the storage of helium and neon in polycationic clusters.</p>
     </section>
 
     <!-- ============ PUBLICATIONS ============ -->
