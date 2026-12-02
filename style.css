@@ -136,7 +136,7 @@ p { margin: 0 0 1.1rem; }
 .dated { list-style: none; padding: 0; margin: 0; }
 .dated li {
   display: grid;
-  grid-template-columns: 10rem minmax(0, 1fr);
+  grid-template-columns: 7rem minmax(0, 1fr);
   gap: 1rem;
   padding: 0.35rem 0;
 }
@@ -207,3 +207,10 @@ address { font-style: normal; }
 /* Optional portrait on the home page */
 .portrait { float: right; margin: 0.3rem 0 1rem 1.5rem; width: 160px; height: auto; border-radius: 2px; }
 @media (max-width: 560px) { .portrait { float: none; margin: 0 0 1.2rem; } }
+
+/* Row of news photos: equal heights, widths follow each photo's shape */
+.photos { display: flex; gap: 0.9rem; margin: 1.75rem 0 0; max-width: 560px; }
+.photos figure { margin: 0; min-width: 0; }
+.photos img { display: block; width: 100%; height: auto; border-radius: 2px; }
+.photos figcaption { margin-top: 0.4rem; font-size: 0.85rem; }
+@media (max-width: 560px) { .photos { gap: 0.5rem; } .photos figcaption { font-size: 0.75rem; line-height: 1.3; } }

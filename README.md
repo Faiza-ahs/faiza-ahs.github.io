@@ -1,32 +1,39 @@
 # Faiza Ahsan — personal website
 
-Plain HTML and CSS. There is no build step and no framework.
+Live at **https://faiza-ahs.github.io**. Plain HTML and CSS, no build step, no framework.
 
 ## Files
 
 | File | What it is |
 |---|---|
 | `index.html` | Home page: about, news, research, publications, contact |
-| `cv.html` | Short HTML CV with a link to the PDF |
-| `publications.js` | **The publication list.** Edit this file only to add papers |
-| `style.css` | All styling. Change `--accent` at the top to change the link colour |
+| `cv.html` | Short CV page (years only) with a link to the PDF |
+| `cv.pdf` | Full CV with exact dates. Replace it to update the download |
+| `publications.js` | **The publication list.** Edit only this file to add papers |
+| `style.css` | All styling. `--accent` at the top sets the link colour |
 | `favicon.svg` | Browser tab icon |
-| `cv.pdf` | *Not included yet.* Add your CV PDF with exactly this name |
+| `images/` | Portrait, news photos, research figures (`fig-*.svg`) and the link-preview image (`og-image.jpg`) |
 
 ## Common edits
 
-- **Add a paper**: open `publications.js`, copy one `{ ... },` block, and change its fields. Papers are sorted and grouped by year automatically, and "F. Ahsan" is made bold automatically. When a paper in preparation is published, delete its `status` and fill in `journal`, `year` and `doi`.
-- **News**: in `index.html`, find `NEWS` and add or remove a `<li>` line. Keep 3–5 items.
-- **Current position**: in `index.html`, find `Current position`, then uncomment and fill in that line.
-- **Photo**: put `faiza.jpg` in this folder and uncomment the `<img>` line in `index.html`.
-- **Research figures**: put the images in a `figures/` folder and uncomment the `<figure>` example in the Research section. Always write a meaningful `alt` text.
+- **Add a paper:** in `publications.js`, copy one `{ ... },` block and change its fields. Papers are sorted by year automatically and "F. Ahsan" is made bold. When a paper in preparation is published, empty its `status` and fill in `journal`, `year` and `doi`.
+- **News:** in `index.html`, find `NEWS` and add or remove an `<li>` line. Keep 3–5 items.
+- **News photos:** the row under News (`<div class="photos">`). Each photo's `flex` number is its width divided by its height.
+- **Current position:** in `index.html`, find `Current position`, uncomment that line and fill it in.
+- **Research figures:** `images/fig-*.svg` are text files; edit labels in VS Code like HTML. Keep `width`/`height` in `index.html` equal to the figure's `viewBox` size.
+- **Links:** `<a href="WEB ADDRESS">words to click</a>`.
 
-## Putting it online with GitHub Pages (free)
+## Workflow (Terminal)
 
-1. Create a GitHub account if you don't have one. Your username becomes the address.
-2. Create a new **public** repository named exactly `USERNAME.github.io`.
-3. Upload all files from this folder: on the repository page, choose **Add file → Upload files**, drag them in and choose **Commit changes**.
-4. Go to **Settings → Pages**. Under *Build and deployment*, choose **Deploy from a branch**, branch `main`, folder `/ (root)`, and save.
-5. After a minute or two the site is live at `https://USERNAME.github.io`.
+```bash
+cd ~/Downloads/faiza-ahs.github.io
+git pull                        # get any changes made on github.com
+# ...edit files in VS Code...
+python3 -m http.server 8000     # preview at http://localhost:8000, stop with Ctrl+C
+git diff                        # see what changed (q to quit)
+git add .
+git commit -m "Short note about the change"
+git push                        # live within 1–2 minutes
+```
 
-To update the site later, edit a file on GitHub (the pencil icon) and commit the change. The site updates within a minute or two.
+Undo unpublished edits to a file: `git restore FILENAME`.
