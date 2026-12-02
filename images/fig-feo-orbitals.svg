@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" role="img" aria-labelledby="t d">
+  <title id="t">d-orbital occupations of Fe(IV)=O in the S = 1 and S = 2 states</title>
+  <desc id="d">Energy-level diagram of the iron d-based orbitals of an Fe(IV)=O unit, lowest to highest: delta (d xy), two pi-star (d xz and d yz), sigma-star (d x2 minus y2) and sigma-star (d z2). The S = 1 state has two electrons in d xy and one in each pi-star orbital. The S = 2 state has one electron each in d xy, both pi-star orbitals and sigma-star d x2 minus y2. These close-lying orbitals are why multiconfigurational methods are needed.</desc>
+  <style>
+    text { font-family: "Source Serif 4", Georgia, serif; fill: #1d1d1b; }
+    .orb { font-size: 15px; }
+    .head { font-size: 17px; font-weight: 600; }
+    .small { font-size: 13px; fill: #5c5b57; }
+    .lvl { stroke: #1d1d1b; stroke-width: 2.4; stroke-linecap: round; }
+    .up { stroke: #1f4a7a; stroke-width: 2.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .dn { stroke: #b03a2e; stroke-width: 2.2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs>
+    <g id="u"><path class="up" d="M0 13 V-13 M-5 -7 L0 -13 L5 -7"/></g>
+    <g id="dw"><path class="dn" d="M0 -13 V13 M-5 7 L0 13 L5 7"/></g>
+  </defs>
+  <rect width="680" height="340" fill="#ffffff"/>
+
+  <!-- energy axis -->
+  <line x1="40" y1="300" x2="40" y2="50" stroke="#5c5b57" stroke-width="1.4"/>
+  <path d="M34 60 L40 46 L46 60" fill="none" stroke="#5c5b57" stroke-width="1.4"/>
+  <text class="small" x="30" y="180" transform="rotate(-90 30 180)" text-anchor="middle">energy</text>
+
+  <!-- orbital labels (centre column) -->
+  <text class="orb" x="340" y="74"  text-anchor="middle">σ*(d<tspan baseline-shift="sub" font-size="10">z²</tspan>)</text>
+  <text class="orb" x="340" y="134" text-anchor="middle">σ*(d<tspan baseline-shift="sub" font-size="10">x²–y²</tspan>)</text>
+  <text class="orb" x="340" y="204" text-anchor="middle">π*(d<tspan baseline-shift="sub" font-size="10">xz</tspan>, d<tspan baseline-shift="sub" font-size="10">yz</tspan>)</text>
+  <text class="orb" x="340" y="274" text-anchor="middle">δ(d<tspan baseline-shift="sub" font-size="10">xy</tspan>)</text>
+  <line x1="268" y1="70" x2="232" y2="70" stroke="#e3e0d8"/><line x1="412" y1="70" x2="448" y2="70" stroke="#e3e0d8"/>
+
+  <!-- S = 1 column -->
+  <text class="head" x="160" y="34" text-anchor="middle">S = 1</text>
+  <line class="lvl" x1="130" y1="70" x2="190" y2="70"/>
+  <line class="lvl" x1="130" y1="130" x2="190" y2="130"/>
+  <line class="lvl" x1="95" y1="200" x2="150" y2="200"/><line class="lvl" x1="170" y1="200" x2="225" y2="200"/>
+  <line class="lvl" x1="130" y1="270" x2="190" y2="270"/>
+  <use href="#u" x="122" y="200"/><use href="#u" x="197" y="200"/>
+  <use href="#u" x="152" y="270"/><use href="#dw" x="168" y="270"/>
+
+  <!-- S = 2 column -->
+  <text class="head" x="520" y="34" text-anchor="middle">S = 2</text>
+  <line class="lvl" x1="490" y1="70" x2="550" y2="70"/>
+  <line class="lvl" x1="490" y1="130" x2="550" y2="130"/>
+  <line class="lvl" x1="455" y1="200" x2="510" y2="200"/><line class="lvl" x1="530" y1="200" x2="585" y2="200"/>
+  <line class="lvl" x1="490" y1="270" x2="550" y2="270"/>
+  <use href="#u" x="520" y="130"/>
+  <use href="#u" x="482" y="200"/><use href="#u" x="557" y="200"/>
+  <use href="#u" x="520" y="270"/>
+
+  <text class="small" x="340" y="322" text-anchor="middle">Close-lying d orbitals and near-degenerate spin states make Fe(IV)=O a multiconfigurational problem.</text>
+</svg>
